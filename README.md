@@ -1,2 +1,3 @@
-# nova-news-aggregator-0h1c
-Automated issue comment bot repository
+# Nova News Aggregator 0H1C
+
+Automated issue comment bot repository.
